@@ -1,0 +1,147 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+
+	--color-background: #F0F0F7;
+	--color-navbar-background: #317A14;
+	--color-navbar-font: #E9E3E3;
+	--color-button-card: #C4C4C4;
+	--color-footer-background: #49D879;
+
+}
+
+html, body{
+  height: 100vh;
+}
+
+body{
+  background: var(--color-background);
+}
+
+.container{
+	font-size: 60%;
+}
+
+.poppins{
+	font-family: 'Poppins', serif;
+}
+
+.poly{
+	font-family: 'Poly', sans-serif;
+}
+
+#navbar{
+	width: 100%;
+	padding: 5px;
+	background: var(--color-navbar-background);
+	
+	display: flex;
+	align-items: center;
+
+	box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+}
+
+#navbar label{
+	font-size: 1.6rem;
+	font-weight: 400;
+}
+
+#navbar label, #navbar ul a {
+	font-family: 'Poppins', serif;
+	color: var(--color-navbar-font);
+	text-shadow: 0.1em 0.1em 0.2em black;
+}
+
+#navbar ul{
+	margin-left: 10rem;
+	width: 50%;
+	list-style: none;
+
+	display: flex;
+	align-content: center;
+	justify-content: space-between;
+}
+
+#navbar ul li{
+	display: inline;
+	margin-left: 5px;
+}
+
+#navbar ul li a{
+	text-decoration: none;
+	font-size: 1.4rem;
+}
+
+.content{
+	margin: 0 auto;
+	width: 80%;
+	padding: 10px;
+}
+
+.content h2{
+	margin-top: 50px;
+	font-size: 1.8rem;
+}
+
+.content h3{
+	margin-top: 20px;
+	font-size: 1.5rem;
+}
+
+.content p{
+	padding: 10px;
+	margin-bottom: 30px;
+	text-align: justify;
+	font-size: 1.2rem;
+}
+
+#buttons{
+	width: 100%;
+	margin-top: 20px;
+
+	display: flex;
+	align-content: center;
+	justify-content: space-between;
+}
+
+#buttons button{
+	display: inline-block;
+	width: 16.83vw;
+	height: 37.82vh;
+	border: 0px;
+	background: var(--color-button-card);
+	padding: 5px;
+	border-radius: 5px;
+}
+
+#buttons button *{
+	display: block;
+	align-content: center;
+	justify-content: center;
+}
+
+#buttons button img{
+	margin: 0 auto;
+	padding: 5px;
+	width: 150px;
+	height: 150px;
+	left: 595px;
+	top: 1852px;
+
+	background: #0F5D87;
+	border-radius: 5px;
+}
+
+#buttons button .text{
+	margin-top: 10px;
+	font-family: 'Poppins', serif;
+	font-weight: bold;
+	font-size: 1.2rem;
+}
+
+.footer{
+	margin-top: 20px;
+	background: var(--color-footer-background);
+	height: 20px;
+}
